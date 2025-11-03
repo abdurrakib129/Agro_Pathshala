@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Detail - Agro Pathshala</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html"><img src="Images/AP logo.png" alt="Agro Pathshala Logo" class="header-logo"></a>
+                    <!-- <h1>Agro Pathshala</h1> -->
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="#" class="nav-link" onclick="openMissionPopup()">Mission</a></li>
+                        <li><a href="courses.html" class="nav-link">Courses</a></li>
+                        <li><a href="#contact" class="nav-link" onclick="scrollToContact()">Contact</a></li>
+                        <li><a href="login.html" class="nav-link">Login</a></li>
+                    </ul>
+                    <div class="mobile-menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Course Detail Main Content -->
+    <main class="course-detail-main">
+        <div class="container">
+            <!-- Video Player Section -->
+            <section class="video-section">
+                <div class="video-container">
+                    <div class="video-player">
+                        <iframe id="courseVideo" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h2 id="courseTitle">Mushroom Cultivation Basics</h2>
+                        <p id="courseDescription">Learn the fundamental principles of mushroom cultivation from substrate preparation to harvesting techniques.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Course Content Section -->
+            <section class="course-content-section">
+                <div class="course-content-container">
+                    <div class="video-list-container">
+                        <h3>Course Videos</h3>
+                        <div class="video-list" id="videoList">
+                            <!-- Videos will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- More Courses Section -->
+            <section class="more-courses-section">
+                <h3>More Courses</h3>
+                <div class="courses-grid">
+                    <div class="course-card" onclick="openCourse('bee-farming')">
+                        <img src="./Images/Bee.png" alt="Bee Farming">
+                        <div class="course-content">
+                            <h4>Bee Farming</h4>
+                            <p>Master the art of beekeeping and honey production techniques.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 6 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Intermediate</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('dragon-fruit-farming')">
+                        <img src="./Images/Dragon.png" alt="Dragon Fruit Farming">
+                        <div class="course-content">
+                            <h4>Dragon Fruit Farming</h4>
+                            <p>Discover the secrets of profitable dragon fruit cultivation.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 10 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Advanced</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('dairy-farming')">
+                        <img src="./Images/Dairy.png" alt="Dairy Farming">
+                        <div class="course-content">
+                            <h4>Dairy Farming</h4>
+                            <p>Learn modern dairy farming techniques for maximum milk production.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 12 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Beginner</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('organic-farming')">
+                        <img src="./Images/Organic%20Farming.png" alt="Organic Farming">
+                        <div class="course-content">
+                            <h4>Organic Farming</h4>
+                            <p>Master sustainable organic farming practices for healthy crops.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 9 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Intermediate</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-seedling"></i>  Agro Pathshala</h3>
+                    <p>Empowering rural communities through agricultural education.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Agro Pathshala. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mission Popup -->
+    <div id="missionPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closeMissionPopup()">&times;</span>
+            <h2>Our Mission</h2>
+            <p>Agro Pathshala is dedicated to empowering rural communities across Bangladesh by providing accessible, practical agricultural education. We believe that knowledge is the key to sustainable farming practices and economic prosperity.</p>
+            <p>Our mission is to bridge the gap between traditional farming methods and modern agricultural techniques, helping farmers increase their yields, improve their livelihoods, and contribute to food security in our nation.</p>
+            <p>Through our comprehensive online platform, we offer courses in mushroom cultivation, bee farming, dragon fruit farming, dairy farming, and many other agricultural practices that can transform rural economies.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

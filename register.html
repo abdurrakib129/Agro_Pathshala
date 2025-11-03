@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Agro Pathshala</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html"><img src="Images/AP logo.png" alt="Agro Pathshala Logo" class="header-logo"></a>
+                    <!-- <h1>Agro Pathshala</h1> -->
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="#" class="nav-link" onclick="openMissionPopup()">Mission</a></li>
+                        <li><a href="courses.html" class="nav-link">Courses</a></li>
+                        <li><a href="#contact" class="nav-link" onclick="scrollToContact()">Contact</a></li>
+                        <li><a href="login.html" class="nav-link">Login</a></li>
+                    </ul>
+                    <div class="mobile-menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Registration Section -->
+    <main class="auth-main">
+        <div class="container">
+            <div class="auth-container">
+                <div class="auth-card">
+                    <div class="auth-header">
+                        <h2><i class="fas fa-user-plus"></i> Join Agro Pathshala</h2>
+                        <p>Start your agricultural learning journey today!</p>
+                    </div>
+                    
+                    <div class="payment-info">
+                        <div class="payment-badge">
+                            <i class="fas fa-gift"></i>
+                            <span>Enroll by $100 for lifetime access</span>
+                        </div>
+                    </div>
+                    
+                    <form class="auth-form" id="registerForm">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="Create a password" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="bkashNumber">bKash Number</label>
+                            <input type="tel" id="bkashNumber" name="bkashNumber" placeholder="01XXXXXXXXX" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="bkashTransaction">bKash Transaction ID</label>
+                            <input type="text" id="bkashTransaction" name="bkashTransaction" placeholder="Enter transaction ID" required>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+                    </form>
+                    
+                    <div class="auth-links">
+                        <a href="login.html" class="auth-link">Already have an account? Login</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-seedling"></i> Agro Pathshala</h3>
+                    <p>Empowering rural communities through agricultural education.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Agro Pathshala. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mission Popup -->
+    <div id="missionPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closeMissionPopup()">&times;</span>
+            <h2>Our Mission</h2>
+            <p>Agro Pathshala is dedicated to empowering rural communities across Bangladesh by providing accessible, practical agricultural education. We believe that knowledge is the key to sustainable farming practices and economic prosperity.</p>
+            <p>Our mission is to bridge the gap between traditional farming methods and modern agricultural techniques, helping farmers increase their yields, improve their livelihoods, and contribute to food security in our nation.</p>
+            <p>Through our comprehensive online platform, we offer courses in mushroom cultivation, bee farming, dragon fruit farming, dairy farming, and many other agricultural practices that can transform rural economies.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

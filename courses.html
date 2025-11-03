@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Agro Pathshala</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html"><img src="Images/AP logo.png" alt="Agro Pathshala Logo" class="header-logo"></a>
+                    <!-- <h1>Agro Pathshala</h1> -->
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="#" class="nav-link" onclick="openMissionPopup()">Mission</a></li>
+                        <li><a href="courses.html" class="nav-link">Courses</a></li>
+                        <li><a href="#contact" class="nav-link" onclick="scrollToContact()">Contact</a></li>
+                        <li><a href="login.html" class="nav-link">Login</a></li>
+                    </ul>
+                    <div class="mobile-menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Courses Main Content -->
+    <main class="courses-main">
+        <div class="container">
+            <div class="courses-header">
+                <h2>Our Agricultural Courses</h2>
+                <p>Choose from our comprehensive range of farming courses designed for rural entrepreneurs</p>
+            </div>
+
+            <!-- Courses Grid -->
+            <section class="courses-section">
+                <div class="courses-grid">
+                    <div class="course-card" onclick="openCourse('mushroom-cultivation')">
+                        <img src="./Images/mushroom.png" alt="Mushroom Cultivation">
+                        <div class="course-content">
+                            <h4>Mushroom Cultivation</h4>
+                            <p>Learn the complete process of growing mushrooms for commercial purposes. From substrate preparation to harvesting and marketing.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 8 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Beginner</span>
+                                <span class="course-price">$100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('bee-farming')">
+                        <img src="./Images/Bee.png" alt="Bee Farming">
+                        <div class="course-content">
+                            <h4>Bee Farming</h4>
+                            <p>Master the art of beekeeping and honey production techniques. Learn about hive management, honey extraction, and bee health.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 6 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Intermediate</span>
+                                <span class="course-price">$100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('dragon-fruit-farming')">
+                        <img src="./Images/Dragon.png" alt="Dragon Fruit Farming">
+                        <div class="course-content">
+                            <h4>Dragon Fruit Farming</h4>
+                            <p>Discover the secrets of profitable dragon fruit cultivation. Learn about planting, care, and harvesting techniques.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 10 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Advanced</span>
+                                <span class="course-price">$100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('dairy-farming')">
+                        <img src="./Images/Dairy.png" alt="Dairy Farming">
+                        <div class="course-content">
+                            <h4>Dairy Farming</h4>
+                            <p>Learn modern dairy farming techniques for maximum milk production. Covering nutrition, breeding, and health management.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 12 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Beginner</span>
+                                <span class="course-price">$100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('organic-farming')">
+                        <img src="./Images/Organic%20Farming.png" alt="Organic Farming">
+                        <div class="course-content">
+                            <h4>Organic Farming</h4>
+                            <p>Master sustainable organic farming practices for healthy crops. Learn about composting, pest control, and soil health.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 9 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Intermediate</span>
+                                <span class="course-price">$100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('poultry-farming')">
+                        <img src="./Images/Dairy.png" alt="Poultry Farming">
+                        <div class="course-content">
+                            <h4>Poultry Farming</h4>
+                            <p>Learn efficient poultry farming for eggs and meat production. Covering housing, feeding, and disease prevention.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 7 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Beginner</span>
+                                <span class="course-price">$100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('fish-farming')">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&h=250&fit=crop" alt="Fish Farming">
+                        <div class="course-content">
+                            <h4>Fish Farming</h4>
+                            <p>Master aquaculture techniques for profitable fish farming. Learn about pond management, feeding, and harvesting.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 8 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Intermediate</span>
+                                <span class="course-price">$100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('goat-farming')">
+                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400&h=250&fit=crop" alt="Goat Farming">
+                        <div class="course-content">
+                            <h4>Goat Farming</h4>
+                            <p>Learn profitable goat farming techniques. Covering breeding, feeding, health management, and marketing strategies.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 6 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Beginner</span>
+                                <span class="course-price">$100</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="course-card" onclick="openCourse('vegetable-farming')">
+                        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400&h=250&fit=crop" alt="Vegetable Farming">
+                        <div class="course-content">
+                            <h4>Vegetable Farming</h4>
+                            <p>Master modern vegetable farming techniques for year-round production. Learn about greenhouse farming and crop rotation.</p>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fas fa-clock"></i> 10 hours</span>
+                                <span class="course-level"><i class="fas fa-signal"></i> Beginner</span>
+                                <span class="course-price">$100</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="cta-section">
+                <div class="cta-content">
+                    <h3>Ready to Start Your Agricultural Journey?</h3>
+                    <p>Join thousands of successful farmers who have transformed their lives through our courses.</p>
+                    <div class="cta-buttons">
+                        <a href="register.html" class="btn btn-primary">Enroll Now</a>
+                        <a href="login.html" class="btn btn-secondary">Login</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-seedling"></i>  Agro Pathshala</h3>
+                    <p>Empowering rural communities through agricultural education.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Agro Pathshala. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mission Popup -->
+    <div id="missionPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closeMissionPopup()">&times;</span>
+            <h2>Our Mission</h2>
+            <p>Agro Pathshala is dedicated to empowering rural communities across Bangladesh by providing accessible, practical agricultural education. We believe that knowledge is the key to sustainable farming practices and economic prosperity.</p>
+            <p>Our mission is to bridge the gap between traditional farming methods and modern agricultural techniques, helping farmers increase their yields, improve their livelihoods, and contribute to food security in our nation.</p>
+            <p>Through our comprehensive online platform, we offer courses in mushroom cultivation, bee farming, dragon fruit farming, dairy farming, and many other agricultural practices that can transform rural economies.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

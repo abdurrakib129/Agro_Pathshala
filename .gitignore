@@ -1,0 +1,32 @@
+# Node
+node_modules/
+
+# Env files
+.env
+
+# Build outputs
+dist/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Misc
+*.log
+
+# Windows
+desktop.ini
+
+# Optional: keep track of images and other assets
+# (Remove any entries below if you want those tracked)
+
+# End of file
